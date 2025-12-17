@@ -41,7 +41,8 @@
 ---
 
 ## 🎧 Fun Corner
-> When I'm not coding, I'm either vibing to music 🎶, journaling ✍️, or imagining new tech ideas 🚀
+> When I'm not coding, I'm either vibing to music 🎶, journaling ✍️, reading novels 📚
+ or imagining new tech ideas 🚀
 
 ---
 
