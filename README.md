@@ -7,7 +7,7 @@
 
 ---
 
-## 🌈 About Me
+##  About Me
 ✨ Curious explorer in the world of technology  
 🎓 BCA student at Dayananda Sagar University  
 💻 Love building practical, real-world applications  
